@@ -1,4 +1,3 @@
-# VLESS — Armenia + Azerbaijan — 2026-12-25 18:06 UTC
-# 1 configs
+# VLESS — Armenia + Azerbaijan — 2026-12-25 23:37 UTC
+# 0 configs
 
-vless://a82ec5f3-043b-4f0b-a12e-6c81414fd0bc@194.36.37.204:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=am-ufo.maxleshax.icu&fp=chrome&pbk=Phkz6QXNlkLU9k5oHL0iixjHnuLvxERtVdFQmGL13xc&sid=02e2863821229dfc#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20583734

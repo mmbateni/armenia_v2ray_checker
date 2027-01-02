@@ -1,5 +1,3 @@
-# VLESS — Armenia + Azerbaijan — 2027-01-02 01:04 UTC
-# 2 configs
+# VLESS — Armenia + Azerbaijan — 2027-01-02 11:04 UTC
+# 0 configs
 
-vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@91.198.108.17:8447?security=reality&encryption=none&pbk=H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cooolbox.bg&sid=44087498a48b1bce#Tel-@ProxyMtAlpha😈
-vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@91.198.108.17:8447?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw&fp=firefox&type=tcp&sni=www.cooolbox.bg&sid=44087498a48b1bce#REALITY|AM🇦🇲
